@@ -84,37 +84,36 @@
   // Fonti: varesefc.com (rosa ufficiale), Transfermarkt (anno di nascita, provenienza),
   // formazioni Sofascore per abbinare le foto (in Serie D i numeri cambiano a ogni partita).
   // Capone e Tronci rimossi (risoluzione consensuale del 20/10/2026).
-  // img: foto con giocatore identificato dal numero di maglia nella formazione di quel giorno.
+  // img: foto del club (WhatsApp 28/11/2026, con nome) in assets/img/rosa/; Bruzzone, Salera, Berbenni, Favale e
+  // Ndagijimana identificati dal numero di maglia nelle formazioni (confermati dal club).
   const ROLES = { por: 'Portiere', dif: 'Difensore', cen: 'Centrocampista', att: 'Attaccante' };
   const SQUAD = [
-    ['por', 'Giulio', 'Mangano', { y: 1999, from: 'Enna' }],
-    ['por', 'Gabriele', 'Gruttadauria', { y: 2009, from: 'Pro Sesto' }],
-    ['por', 'Tommaso', 'Miglierina', { y: 2008, isNew: true }],
+    ['por', 'Giulio', 'Mangano', {y: 1999, from: 'Enna', img: 'rosa/mangano.jpg', pos: '50% 22%' }],
+    ['por', 'Gabriele', 'Gruttadauria', {y: 2009, from: 'Pro Sesto', img: 'rosa/gruttadauria.jpg', pos: '45% 22%' }],
+    ['por', 'Tommaso', 'Miglierina', {y: 2008, isNew: true, img: 'rosa/miglierina.jpg', pos: '45% 25%' }],
     ['dif', 'Matteo', 'Bruzzone', { y: 1994, from: "Sant'Angelo", cap: true, img: 'p18.jpg', pos: '45% 22%' }],
     ['dif', 'Vittorio', 'Salera', { y: 2007, from: 'Cremonese', img: 'p04.jpg', pos: '50% 24%' }],
     ['dif', 'Lorenzo', 'Berbenni', { y: 2002, from: 'Fossano', img: 'p03.jpg', pos: '55% 20%' }],
-    ['dif', 'Manuel', 'Costante', { y: 2004, from: 'Oltrepò' }],
-    ['dif', 'Stefano', 'Molinari', { y: 2000, from: 'Trevigliese' }],
-    ['dif', 'Elton', 'Dodaj', { y: 2009, from: 'Pro Patria' }],
-    ['dif', 'Gabriele', 'Castellucchio', { y: 2009, from: 'Cremonese' }],
-    ['dif', 'Massimiliano', 'Montonati', { y: 2008, from: 'Vivaio Varese' }],
-    ['cen', 'Orso Maria', 'De Ponti', { y: 2005, from: 'Fiorenzuola' }],
-    ['cen', 'Roberto', 'Beretta', { y: 2001, from: 'Villa Valle', img: 'p17.jpg', pos: '50% 55%' }],
-    ['cen', 'Andrea', 'Piantoni', { y: 2006, from: 'Folgore Caratese', isNew: true }],
-    ['cen', 'Andrea', 'Malinverno', { y: 2002, from: 'Lecco', since: 2022 }],
-    ['cen', 'Matteo', 'Carbone', { y: 2003, from: 'Univ. of the Pacific (USA)', isNew: true }],
-    ['cen', 'Edoardo', 'Fabris', { y: 2008, from: 'Vivaio Varese' }],
-    ['cen', 'Mattia', 'Del Signore', { y: 2008, from: 'Vivaio Varese' }],
-    ['cen', 'Andrea', 'Bianchi', { y: 2008, from: 'Vivaio Varese' }],
-    ['att', 'Matteo', 'Barzotti', { y: 1992, from: 'Giana Erminio' }],
+    ['dif', 'Manuel', 'Costante', {y: 2004, from: 'Oltrepò', img: 'rosa/costante.jpg', pos: '50% 22%' }],
+    ['dif', 'Stefano', 'Molinari', {y: 2000, from: 'Trevigliese', img: 'rosa/molinari.jpg', pos: '50% 22%' }],
+    ['dif', 'Elton', 'Dodaj', {y: 2009, from: 'Pro Patria', img: 'rosa/dodaj.jpg', pos: '50% 22%' }],
+    ['dif', 'Gabriele', 'Castellucchio', {y: 2009, from: 'Cremonese', img: 'rosa/castellucchio.jpg', pos: '50% 22%' }],
+    ['dif', 'Massimiliano', 'Montonati', {y: 2008, from: 'Vivaio Varese', img: 'rosa/montonati.jpg', pos: '50% 18%' }],
+    ['cen', 'Orso Maria', 'De Ponti', {y: 2005, from: 'Fiorenzuola', img: 'rosa/de-ponti.jpg', pos: '50% 22%' }],
+    ['cen', 'Roberto', 'Beretta', {y: 2001, from: 'Villa Valle', img: 'rosa/beretta.jpg', pos: '50% 22%' }],
+    ['cen', 'Andrea', 'Piantoni', {y: 2006, from: 'Folgore Caratese', isNew: true, img: 'rosa/piantoni.jpg', pos: '50% 22%' }],
+    ['cen', 'Andrea', 'Malinverno', {y: 2002, from: 'Lecco', since: 2022, img: 'rosa/malinverno.jpg', pos: '50% 22%' }],
+    ['cen', 'Matteo', 'Carbone', {y: 2003, from: 'Univ. of the Pacific (USA)', isNew: true, img: 'rosa/carbone.jpg', pos: '50% 22%' }],
+    ['cen', 'Edoardo', 'Fabris', {y: 2008, from: 'Vivaio Varese', img: 'rosa/fabris.jpg', pos: '50% 22%' }],
+    ['cen', 'Mattia', 'Del Signore', {y: 2008, from: 'Vivaio Varese', img: 'rosa/del-signore.jpg', pos: '50% 22%' }],
+    ['cen', 'Andrea', 'Bianchi', {y: 2008, from: 'Vivaio Varese', img: 'rosa/bianchi.jpg', pos: '50% 22%' }],
+    ['att', 'Matteo', 'Barzotti', {y: 1992, from: 'Giana Erminio', img: 'rosa/barzotti.jpg', pos: '50% 22%' }],
     ['att', 'Daniele', 'Favale', { y: 2002, from: 'Chisola', img: 'p01.jpg', pos: '50% 30%' }],
-    ['att', 'Abraham', 'Sovogui', { y: 2006, from: 'Brest B (Francia)' }],
+    ['att', 'Abraham', 'Sovogui', {y: 2006, from: 'Brest B (Francia)', img: 'rosa/sovogui.jpg', pos: '50% 18%' }],
     ['att', 'Matthis', 'Ndagijimana', { y: 2007, from: 'Dunkerque U19 (Francia)', img: 'p02.jpg', pos: '45% 22%' }],
-    ['att', 'Pietro', 'Cogliati', { y: 1992, from: 'Pro Palazzolo' }],
-    ['att', 'Edoardo', 'Gallotti', { y: 2008, from: 'Vivaio Varese' }],
-    ['att', 'Andrea', 'Zaffanelli', { y: 2009, from: 'Milan U17' }],
-    ['att', 'Mattia', 'Barbaro', {}],
-    ['att', 'Niccolò', 'Romero', {}]
+    ['att', 'Pietro', 'Cogliati', {y: 1992, from: 'Pro Palazzolo', img: 'rosa/cogliati.jpg', pos: '50% 22%' }],
+    ['att', 'Edoardo', 'Gallotti', {y: 2008, from: 'Vivaio Varese', img: 'rosa/gallotti.jpg', pos: '50% 22%' }],
+    ['att', 'Andrea', 'Zaffanelli', {y: 2009, from: 'Milan U17', img: 'rosa/zaffanelli.jpg', pos: '50% 20%' }]
   ];
   const card = ([role, fn, ln, o]) => {
     const li = document.createElement('li');
@@ -199,7 +198,7 @@
 
   /* ---------- reveal on scroll ---------- */
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const targets = document.querySelectorAll('.ps-line, .ps-mom__head, .ps-fut__grid figure, .ps-leg__names li, .ps-casa__copy, .ps-end__copy, .bus__intro, .m, .stats li, .nc, .sco__list li, .legs__grid li, .tier, .tix__way, .price li, .accr__list li, .camp__card, .gteams li, .ystaff__block, .viv__head, .yb, .safe, .hviv__card, .sea__stats li, .sea__table, .cont__card, .place, .org__list li, .join__in, .hrosa__head, .plan, .who, .tl, .visit, .player, .staff, .card, .club__copy, .legends, .stadium, .partner__main div, .social__in, .next, .results');
+  const targets = document.querySelectorAll('.ps-par__main .pt, .ps-par__grid .pt, .ps-line, .ps-mom__head, .ps-fut__grid figure, .ps-leg__names li, .ps-casa__copy, .ps-end__copy, .bus__intro, .m, .stats li, .nc, .sco__list li, .legs__grid li, .tier, .tix__way, .price li, .accr__list li, .camp__card, .gteams li, .ystaff__block, .viv__head, .yb, .safe, .hviv__card, .sea__stats li, .sea__table, .cont__card, .place, .org__list li, .join__in, .hrosa__head, .plan, .who, .tl, .visit, .player, .staff, .card, .club__copy, .legends, .stadium, .partner__main div, .social__in, .next, .results');
   if ('IntersectionObserver' in window && !reduce) {
     targets.forEach((t) => t.classList.add('rv'));
     const io = new IntersectionObserver((entries) => {
