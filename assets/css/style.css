@@ -1208,3 +1208,7 @@ a.pt--xl:hover{background:var(--red)}
   .tour__ctrl{display:none}
   .org .display,.legs .display,.sco .display{font-size:clamp(2rem,9vw,3.4rem)}
 }
+
+/* galleria femminile: ogni foto tiene le sue proporzioni */
+.ftour .tour__item{width:auto!important}
+.ftour .tour__item[style*="2/3"]{height:clamp(300px,52vh,520px)}
